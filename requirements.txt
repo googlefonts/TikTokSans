@@ -51,7 +51,7 @@ certifi==2025.8.3
     # via
     #   requests
     #   selenium
-cffi==1.17.1
+cffi==2.1.1
     # via
     #   cryptography
     #   pygit2
@@ -62,7 +62,7 @@ charset-normalizer==3.4.3
     # via requests
 compreffor==0.5.6
     # via ufo2ft
-cryptography==45.0.6
+cryptography==50.0.0
     # via pyjwt
 defcon[lxml,pens]==0.12.2
     # via
@@ -330,6 +330,7 @@ typing-extensions==4.14.1
     # via
     #   beautifulsoup4
     #   cattrs
+    #   cryptography
     #   exceptiongroup
     #   pygithub
     #   selenium
