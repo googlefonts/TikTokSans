@@ -207,7 +207,7 @@ openstep-plist==0.5.0
     #   glyphslib
 opentype-sanitizer==9.2.0
     # via gftools
-orjson==3.11.1
+orjson==3.13.0
     # via
     #   babelfont
     #   ufolib2
