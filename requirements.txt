@@ -146,7 +146,7 @@ gftools @ git+https://github.com/googlefonts/gftools@77fca7f282b4277cbbf01a462d5
     # via -r requirements.in
 gitdb==4.0.12
     # via gitpython
-gitpython==3.1.45
+gitpython==3.2.1
     # via font-v
 glyphsets==1.1.0
     # via
