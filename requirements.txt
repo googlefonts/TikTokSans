@@ -282,7 +282,7 @@ ruamel-yaml-clib==0.2.12
     # via ruamel-yaml
 selenium==4.34.2
     # via diffenator2
-sh==2.2.2
+sh==2.2.4
     # via -r requirements.in
 six==1.17.0
     # via
