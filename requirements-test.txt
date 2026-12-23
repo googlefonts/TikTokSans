@@ -310,7 +310,7 @@ pyyaml==6.0.2
     #   glyphsets
 regex==2025.7.34
     # via nanoemoji
-requests==2.32.4
+requests==2.33.0
     # via
     #   fontbakery
     #   gftools
