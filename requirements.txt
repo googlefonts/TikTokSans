@@ -171,7 +171,7 @@ jinja2==3.1.6
     # via
     #   diffenator2
     #   gftools
-lxml==6.0.0
+lxml==6.1.0
     # via
     #   afdko
     #   fontfeatures
